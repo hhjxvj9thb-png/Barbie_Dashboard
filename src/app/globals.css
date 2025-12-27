@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Barbie Palette */
+  --barbie-pink: #E91E63;
+  --barbie-light: #F8BBD0;
+  --barbie-dark: #C2185B;
+  --barbie-accent: #FCE4EC;
+
+  /* Modern UI - Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --glass-shadow: 0 8px 32px 0 rgba(233, 30, 99, 0.15);
+}
+
+@theme {
+  --color-barbie-pink: var(--barbie-pink);
+  --color-barbie-light: var(--barbie-light);
+  --color-barbie-dark: var(--barbie-dark);
+  --color-barbie-accent: var(--barbie-accent);
+
+  --animate-shine: shine 1.5s ease-in-out infinite;
+
+  @keyframes shine {
+    0% {
+      transform: translateX(-100%);
+    }
+
+    100% {
+      transform: translateX(100%);
+    }
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: radial-gradient(circle at top left, #FCE4EC, #ffffff);
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+/* Scrollbar personnalisée */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--barbie-pink);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--barbie-dark);
+}
